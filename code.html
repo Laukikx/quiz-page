@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cricket Quiz</title>
+<link rel="stylesheet" href="code.css">
+</head>
+<body>
+
+<header>
+  <h1>Cricket Quiz</h1>
+  <button id="themeToggle">🏏</button>
+</header>
+
+<main >
+
+<section id="home">
+  <h2>Welcome — Start Your Quiz</h2>
+  
+  <input id="fullName" placeholder="Full Name*" required>
+  <input id="rollNumber" placeholder="Roll Number*" required>
+  <input id="email" placeholder="Email*" required>
+  <button id="startBtn" class="btn primary">Start Quiz</button>
+</section>
+
+<section id="quiz" class="hidden">
+  <h2 id="questionText"></h2>
+  <div id="options"></div>
+  <button id="nextBtn" class="btn" disabled>Next</button>
+</section>
+
+<section id="result" class="hidden">
+  <h2>Your Score</h2>
+  <p id="finalScore"></p>
+  <h3>Summary</h3>
+  <div id="summary"></div>
+
+  <div class="actions">
+    <button id="retryBtn" class="btn ghost">Retry</button>
+    <button id="newBtn" class="btn ghost">New User</button>
+  </div>
+</section>
+
+</main>
+
+<!-- Audio -->
+<audio id="audioClick" src="./clicksound.mp3"></audio>
+<audio id="audioRight" src="./correct.mp3"></audio>
+<audio id="audioWrong" src="./wrong.mp3"></audio>
+<audio id="audioBg" src="./background sound.mp3" loop></audio>
+
+<script src="code.js"></script>
+</body>
+</html>
